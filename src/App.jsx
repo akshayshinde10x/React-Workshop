@@ -1,17 +1,21 @@
 import { useState } from 'react'
+import heroImg from './assets/hero.png'
+import reactLogo from './assets/react.svg'
+import viteLogo from './assets/vite.svg'
 import './App.css'
-import Button from './Button.jsx'
-import Counter from './Counter.jsx'
+import Welcome from './components/Welcome'
+import Counter from './components/Counter'
 
 function App() {
-  const [loggedIn, setLoggedIn] = useState(true)
+  const [count, setCount] = useState(0)
+  let pname = "Avinash";
 
   return (
-    <div>
-      <h1>Hello from Tech Amplifiers</h1>
-
-      {loggedIn ? <Button /> : <Counter />}
-    </div>
+    <>
+      <h1>This is {pname}, building first react App</h1>
+      <Welcome name={pname}/>
+      <Counter />
+    </>
   )
 }
 
